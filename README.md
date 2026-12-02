@@ -9,3 +9,7 @@ Hecho por chema
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): Me parece que es el ejemplo perfecto para esta práctica
 - [resume/resume.github.com](https://github.com/resume/resume.github.com):Considero que es el más interesante ya que trata sobre github
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): Lo elegí por que con la búsqueda que hice era el más grande de todos Búsqueda: language:javascript stars:>10000
+
+## Normas
+
+Todos los cambios llegan a `main` con un pull request

@@ -12,4 +12,4 @@ Hecho por chema
 
 ## Normas
 
-Todos los cambios llegan a `main` con un pull request.
+Todos los cambios llegan a `main` con un pull request
